@@ -1,0 +1,15 @@
+{
+  "name": "超级暴飞龙",
+  "short_name": "超级暴飞龙",
+  "id": "com.example.gamename",
+  "description": "",
+  "orientation": "portrait",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "black",
+  "categories": ["games", "entertainment"],
+  "icons": [{
+        "src": "微信图片_20261214045035_47_3.png",
+        "sizes": "512x512"
+      }]
+}
